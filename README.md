@@ -1,7 +1,7 @@
 ### Sacha Roger
 
-Building **[bra0](https://bra0.org)** — an open-source, local-first knowledge graph studio
-for sovereign agentic AI: peer-to-peer sync, end-to-end encryption, crypto-verified trust,
+Building **[bra0](https://bra0.org)** — an open-source, local-first AI Context Platform
+for sovereign P2P cooperation : peer-to-peer sync, end-to-end encryption, crypto-verified trust,
 so you can delegate to AI without surrendering control.
 
 - Docs: [bra0.org/docs](https://bra0.org/docs/)
