@@ -7,8 +7,6 @@ experience becomes heritage, and heritage becomes the capacity to act — for a 
 that cooperate without giving up their autonomy. AI is one of the capacities it composes; proposing never carries
 the power to decide.
 
-Build with capabilities, not just tools.
-
 **Published today**
 
 - Rust crates, MIT OR Apache-2.0: [bra0-kg](https://crates.io/crates/bra0-kg) · [bra0-topo](https://crates.io/crates/bra0-topo) · [bra0-layout](https://crates.io/crates/bra0-layout)
